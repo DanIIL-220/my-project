@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Common Style Variables */
+
+  /* Color */
+  --Background: #fff;
+  --Divider: #000;
+  --Paragraph-1: #000;
+  --Paragraph-2: #767676;
+
+  /* Gap */
+  --gap-0: 0px;
+  --gap-3: 3px;
+  --gap-4: 4px;
+  --gap-9: 9px;
+  --gap-10: 10px;
+  --gap-15: 15px;
+  --gap-16: 16px;
+  --gap-20: 20px;
+  --gap-30: 30px;
+  --gap-40: 40px;
+
+  /* Padding */
+  --padding-0: 0px;
+  --padding-4: 4px;
+  --padding-10: 10px;
+  --padding-12: 12px;
+  --padding-15: 15px;
+  --padding-16: 16px;
+  --padding-20: 20px;
+  --padding-50: 50px;
+  --padding-100: 100px;
+
+  /* Font */
+  --font-instrument-sans: Instrument Sans;
+
+  /* FontSize */
+  --fs-16: 16px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-30: 30px;
+  --fs-64: 64px;
+
+  /* WidthHeights */
+  --height-1: 1px;
+  --max-w-360: 360px;
+  --max-w-1920: 1920px;
+  --min-w-196: 196px;
+  --min-w-406: 406px;
+  --width-286: 286px;
+  --width-305: 305px;
+  --width-316: 316px;
+  --width-341: 341px;
+  --width-461_3: 461.3px;
+
+  /* LineHeights */
+  --lh-16: 16px;
+  --lh-19: 19px;
+  --lh-24: 24px;
+
+  /* LetterSpacings */
+  --ls--0_03: -0.03;
+  --ls--0_05: -0.05;
+}
+
+/* Base styles for navigation links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.nav-link, .mobile-nav-link {
+  transition: transform 0.2s ease-in-out;
+  display: inline-block;
+  cursor: pointer;
+}
+.nav-link:hover, .mobile-nav-link:hover {
+  transform: scale(1.1);
+}
+
+/* Scroll Animations */
+html.js-enabled main > section,
+html.js-enabled .footer-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+html.js-enabled main > section.is-visible,
+html.js-enabled .footer-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Extra hover effect for links */
+.text-link, .nav-header .images img {
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+}
+.text-link:hover, .nav-header .images img:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Common Style Variables */
+
+  /* Color */
+  --Background: #fff;
+  --Divider: #000;
+  --Paragraph-1: #000;
+  --Paragraph-2: #767676;
+
+  /* Gap */
+  --gap-0: 0px;
+  --gap-9: 9px;
+  --gap-10: 10px;
+  --gap-20: 20px;
+  --gap-30: 30px;
+  --gap-40: 40px;
+
+  /* Padding */
+  --padding-0: 0px;
+  --padding-4: 4px;
+  --padding-10: 10px;
+  --padding-12: 12px;
+  --padding-15: 15px;
+  --padding-16: 16px;
+  --padding-20: 20px;
+  --padding-100: 100px;
+
+  /* Font */
+  --font-instrument-sans: Instrument Sans;
+
+  /* FontSize */
+  --fs-16: 16px;
+  --fs-20: 20px;
+  --fs-64: 64px;
+
+  /* WidthHeights */
+  --max-w-1920: 1920px;
+  --min-w-196: 196px;
+  --min-w-406: 406px;
+  --width-305: 305px;
+
+  /* LineHeights */
+  --lh-16: 16px;
+  --lh-19: 19px;
+
+  /* LetterSpacings */
+  --ls--0_03: -0.03;
+  --ls--0_05: -0.05;
+}
